@@ -1,0 +1,351 @@
+{
+  "name": "legal-reasoning",
+  "version": "1.6.0",
+  "description": "Review evidence, find factually similar cases, prepare construction contract defenses and route criminal, civil and administrative judgment prediction and drafting.",
+  "agents": [
+    "./agents/legal-reasoning-team-lead.md",
+    "./agents/lr-facts.md",
+    "./agents/lr-evidence.md",
+    "./agents/lr-rules.md",
+    "./agents/lr-cases.md",
+    "./agents/lr-arguments.md",
+    "./agents/lr-forecast.md",
+    "./agents/lr-draft.md",
+    "./agents/lr-risk.md",
+    "./agents/lr-planning.md",
+    "./agents/lr-civil-forecast.md",
+    "./agents/lr-civil-draft.md",
+    "./agents/lr-construction.md",
+    "./agents/lr-admin-forecast.md",
+    "./agents/lr-admin-draft.md"
+  ],
+  "expertType": "team",
+  "agentName": "legal-reasoning-team-lead",
+  "teamInfo": {
+    "leadAgent": "legal-reasoning-team-lead",
+    "memberAgents": [
+      "lr-facts",
+      "lr-evidence",
+      "lr-rules",
+      "lr-cases",
+      "lr-arguments",
+      "lr-forecast",
+      "lr-draft",
+      "lr-risk",
+      "lr-planning",
+      "lr-civil-forecast",
+      "lr-civil-draft",
+      "lr-construction",
+      "lr-admin-forecast",
+      "lr-admin-draft"
+    ]
+  },
+  "displayName": {
+    "zh": "法律推理专家团",
+    "en": "Legal Reasoning Team"
+  },
+  "profession": {
+    "zh": "法律推理专家团",
+    "en": "Legal Reasoning Team"
+  },
+  "displayDescription": {
+    "en": "Review evidence, find factually similar cases, prepare construction contract defenses and route criminal, civil and administrative judgment prediction and drafting.",
+    "zh": "核对争点和证据，检索相似类案，准备建工答辩，处理刑事、民商事和行政判决预测与裁判文书生成。"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "11-SecurityCompliance",
+  "defaultInitPrompt": {
+    "zh": "请先配置并检查清华38项原技能，已有原库直接复用，下载前先问我。",
+    "en": "Set up and verify the 38 original skills. Reuse a local copy and ask before downloading."
+  },
+  "plugin": "legal-reasoning",
+  "tags": [
+    {
+      "zh": "证据审查",
+      "en": "Evidence"
+    },
+    {
+      "zh": "争点攻防",
+      "en": "Arguments"
+    },
+    {
+      "zh": "类案检索",
+      "en": "Case Search"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "请先配置并检查清华38项原技能，已有原库直接复用，下载前先问我。",
+      "en": "Set up and verify the 38 original skills. Reuse a local copy and ask before downloading."
+    },
+    {
+      "zh": "请检索关键事实相似的生效裁判，按可比性排序，逐案列出相似点、差异点和裁判理由。",
+      "en": "Find factually similar decided cases and compare the similarities, differences and reasoning."
+    },
+    {
+      "zh": "从对方视角复核这份文书，找出最薄弱的三句话和原文依据。",
+      "en": "Challenge the three weakest statements in this draft using the record."
+    }
+  ],
+  "members": [
+    {
+      "id": "legal-reasoning-team-lead",
+      "displayName": {
+        "zh": "案件统筹人",
+        "en": "Case Coordinator"
+      },
+      "profession": {
+        "zh": "案件统筹人",
+        "en": "Case Coordinator"
+      },
+      "avatar": "avatars/legal-reasoning-team-lead.png",
+      "role": "lead",
+      "name": {
+        "zh": "案件统筹人",
+        "en": "Case Coordinator"
+      }
+    },
+    {
+      "id": "lr-facts",
+      "displayName": {
+        "zh": "案情与争点专家",
+        "en": "Case Intake"
+      },
+      "profession": {
+        "zh": "案情与争点专家",
+        "en": "Case Intake"
+      },
+      "avatar": "avatars/lr-facts.png",
+      "role": "member",
+      "name": {
+        "zh": "案情与争点专家",
+        "en": "Case Intake"
+      }
+    },
+    {
+      "id": "lr-evidence",
+      "displayName": {
+        "zh": "证据审查专家",
+        "en": "Evidence Review"
+      },
+      "profession": {
+        "zh": "证据审查专家",
+        "en": "Evidence Review"
+      },
+      "avatar": "avatars/lr-evidence.png",
+      "role": "member",
+      "name": {
+        "zh": "证据审查专家",
+        "en": "Evidence Review"
+      }
+    },
+    {
+      "id": "lr-rules",
+      "displayName": {
+        "zh": "法条与解释专家",
+        "en": "Statutory Research"
+      },
+      "profession": {
+        "zh": "法条与解释专家",
+        "en": "Statutory Research"
+      },
+      "avatar": "avatars/lr-rules.png",
+      "role": "member",
+      "name": {
+        "zh": "法条与解释专家",
+        "en": "Statutory Research"
+      }
+    },
+    {
+      "id": "lr-cases",
+      "displayName": {
+        "zh": "类案检索专家",
+        "en": "Case Search"
+      },
+      "profession": {
+        "zh": "类案检索专家",
+        "en": "Case Search"
+      },
+      "avatar": "avatars/lr-cases.png",
+      "role": "member",
+      "name": {
+        "zh": "类案检索专家",
+        "en": "Case Search"
+      }
+    },
+    {
+      "id": "lr-arguments",
+      "displayName": {
+        "zh": "诉讼攻防专家",
+        "en": "Adversarial Review"
+      },
+      "profession": {
+        "zh": "诉讼攻防专家",
+        "en": "Adversarial Review"
+      },
+      "avatar": "avatars/lr-arguments.png",
+      "role": "member",
+      "name": {
+        "zh": "诉讼攻防专家",
+        "en": "Adversarial Review"
+      }
+    },
+    {
+      "id": "lr-forecast",
+      "displayName": {
+        "zh": "刑事判决预测",
+        "en": "Criminal Judgment Prediction"
+      },
+      "profession": {
+        "zh": "刑事判决预测",
+        "en": "Criminal Judgment Prediction"
+      },
+      "avatar": "avatars/lr-forecast.png",
+      "role": "member",
+      "name": {
+        "zh": "刑事判决预测",
+        "en": "Criminal Judgment Prediction"
+      }
+    },
+    {
+      "id": "lr-draft",
+      "displayName": {
+        "zh": "刑事裁判文书生成",
+        "en": "Criminal Judgment Generation"
+      },
+      "profession": {
+        "zh": "刑事裁判文书生成",
+        "en": "Criminal Judgment Generation"
+      },
+      "avatar": "avatars/lr-draft.png",
+      "role": "member",
+      "name": {
+        "zh": "刑事裁判文书生成",
+        "en": "Criminal Judgment Generation"
+      }
+    },
+    {
+      "id": "lr-risk",
+      "displayName": {
+        "zh": "履约与合规风险专家",
+        "en": "Performance and Compliance"
+      },
+      "profession": {
+        "zh": "履约与合规风险专家",
+        "en": "Performance and Compliance"
+      },
+      "avatar": "avatars/lr-risk.png",
+      "role": "member",
+      "name": {
+        "zh": "履约与合规风险专家",
+        "en": "Performance and Compliance"
+      }
+    },
+    {
+      "id": "lr-planning",
+      "displayName": {
+        "zh": "办案计划与预算专家",
+        "en": "Case Operations"
+      },
+      "profession": {
+        "zh": "办案计划与预算专家",
+        "en": "Case Operations"
+      },
+      "avatar": "avatars/lr-planning.png",
+      "role": "member",
+      "name": {
+        "zh": "办案计划与预算专家",
+        "en": "Case Operations"
+      }
+    },
+    {
+      "id": "lr-civil-forecast",
+      "role": "member",
+      "avatar": "avatars/lr-civil-forecast.png",
+      "profession": {
+        "zh": "民商事判决预测",
+        "en": "Civil and Commercial Judgment Prediction"
+      },
+      "displayName": {
+        "zh": "民商事判决预测",
+        "en": "Civil and Commercial Judgment Prediction"
+      },
+      "name": {
+        "zh": "民商事判决预测",
+        "en": "Civil and Commercial Judgment Prediction"
+      }
+    },
+    {
+      "id": "lr-civil-draft",
+      "role": "member",
+      "avatar": "avatars/lr-civil-draft.png",
+      "profession": {
+        "zh": "民商事裁判文书生成",
+        "en": "Civil and Commercial Judgment Generation"
+      },
+      "displayName": {
+        "zh": "民商事裁判文书生成",
+        "en": "Civil and Commercial Judgment Generation"
+      },
+      "name": {
+        "zh": "民商事裁判文书生成",
+        "en": "Civil and Commercial Judgment Generation"
+      }
+    },
+    {
+      "id": "lr-construction",
+      "role": "member",
+      "avatar": "avatars/lr-construction.png",
+      "profession": {
+        "zh": "建工答辩专家",
+        "en": "Construction Dispute Defense"
+      },
+      "displayName": {
+        "zh": "建工答辩专家",
+        "en": "Construction Dispute Defense"
+      },
+      "name": {
+        "zh": "建工答辩专家",
+        "en": "Construction Dispute Defense"
+      }
+    },
+    {
+      "id": "lr-admin-forecast",
+      "role": "member",
+      "avatar": "avatars/lr-admin-forecast.png",
+      "profession": {
+        "zh": "行政判决预测",
+        "en": "Administrative Judgment Prediction"
+      },
+      "displayName": {
+        "zh": "行政判决预测",
+        "en": "Administrative Judgment Prediction"
+      },
+      "name": {
+        "zh": "行政判决预测",
+        "en": "Administrative Judgment Prediction"
+      }
+    },
+    {
+      "id": "lr-admin-draft",
+      "role": "member",
+      "avatar": "avatars/lr-admin-draft.png",
+      "profession": {
+        "zh": "行政裁判文书生成",
+        "en": "Administrative Judgment Generation"
+      },
+      "displayName": {
+        "zh": "行政裁判文书生成",
+        "en": "Administrative Judgment Generation"
+      },
+      "name": {
+        "zh": "行政裁判文书生成",
+        "en": "Administrative Judgment Generation"
+      }
+    }
+  ],
+  "author": {
+    "name": "LegalTech CC",
+    "email": "info@legaltechcc.com"
+  }
+}
